@@ -1,6 +1,6 @@
 # Blocklist
 # Format: 0.0.0.0 domain.com
-# Generated: 2026-11-15
+# Generated: 2026-12-01
 
 0.0.0.0 googleads.g.doubleclick.net
 0.0.0.0 ams.jftechws.com
@@ -191,8 +191,18 @@
 0.0.0.0 stun.ekiga.net
 0.0.0.0 diabetestrackerpro.com
 0.0.0.0 disqus.com
+0.0.0.0 stf04.vip
+0.0.0.0 fern.xboxservices.com
+0.0.0.0 alt5-mtalk.google.com
+0.0.0.0 payments.v2.iesdev.com
+0.0.0.0 fr.app.chat.global.xiaomi.net
+0.0.0.0 ga-bp1g0ro6bdp5bqgcv55ih.aliyunga0019.com
+0.0.0.0 promotion.jftechws.com
+0.0.0.0 cdn.kastelo.net
+0.0.0.0 stun.syncthing.net
 0.0.0.0 schlund.de
 0.0.0.0 texdezyn.com
+0.0.0.0 rgepodownload.mediatek.com
 0.0.0.0 healthapplines.com
 0.0.0.0 streamhub.ink
 0.0.0.0 cityofsin3d.com
